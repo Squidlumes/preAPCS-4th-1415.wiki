@@ -1,0 +1,3 @@
+What algorithmic art might you make?
+
+I'm always interested in making art in computers for example photography and videography. Algoithimic art is computer-generated art filled with vibrant colors and patterns. I want to make algorithimic art that surpasses expectations and brings beauty to the naked eye with colors, patterns, and shapes that blend in together that represents a story and a background. 
